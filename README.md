@@ -82,7 +82,7 @@ Preferensi pengunjung seperti tema, pinyin, hanzi tradisional, dan mode tampilan
 ### API Client
 
 ```js
-cidict.annotate('.artikel');
+cidict.annotate('.chinese-text');
 cidict.annotateText('这个故事特别有意思。');
 
 cidict.lookup('喝');
@@ -98,7 +98,7 @@ cidict.toggleTheme();
 cidict.showInline(false);
 cidict.showPopups(false);
 
-cidict.unannotate('.artikel');
+cidict.unannotate('.chinese-text');
 cidict.destroy();
 ```
 
